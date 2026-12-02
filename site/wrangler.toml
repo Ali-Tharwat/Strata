@@ -1,6 +1,6 @@
 name = "strata-site"
 main = "worker.js"
 compatibility_date = "2026-11-01"
-account_id = "a0294a47a080f4cbbccb6819a0296e62"
+account_id = "b2b349428a69d7e54d39fc209b36f663"
 routes = [{ pattern = "strata.c01.dev", custom_domain = true }]
 
